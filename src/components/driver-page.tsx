@@ -87,7 +87,7 @@ export function DriverPage({ slug }: { slug: Driver["slug"] }) {
               </CtaLink>
             ) : null}
             {driver.next ? <CtaLink href={driver.next.href}>{driver.next.label}</CtaLink> : null}
-            <CtaLink href="/dynasty/" variant="secondary">
+            <CtaLink href="/dynasty" variant="secondary">
               Back to Dynasty
             </CtaLink>
           </div>

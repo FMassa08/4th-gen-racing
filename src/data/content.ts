@@ -37,10 +37,10 @@ export type Driver = {
 
 export const navItems = [
   { label: "Home", href: "/" },
-  { label: "Dynasty", href: "/dynasty/" },
-  { label: "Number 6", href: "/number-6/" },
-  { label: "Archive", href: "/archive/" },
-  { label: "Contact", href: "/contact/" }
+  { label: "Dynasty", href: "/dynasty" },
+  { label: "Number 6", href: "/number-6" },
+  { label: "Archive", href: "/archive" },
+  { label: "Contact", href: "/contact" }
 ];
 
 export const imageFoldersFound = [
@@ -657,7 +657,7 @@ export const drivers: Driver[] = [
     generation: "Generation I",
     name: "Adriano Massa",
     shortName: "Adriano",
-    href: "/dynasty/adriano/",
+    href: "/dynasty/adriano",
     theme: "The origin",
     hero: adrianoImages[1],
     portrait: adrianoImages[7],
@@ -703,14 +703,14 @@ export const drivers: Driver[] = [
       images: adrianoContextImages
     },
     images: adrianoImages,
-    next: { label: "Continue to Ademaro", href: "/dynasty/ademaro/" }
+    next: { label: "Continue to Ademaro", href: "/dynasty/ademaro" }
   },
   {
     slug: "ademaro",
     generation: "Generation II",
     name: "Ademaro Massa",
     shortName: "Ademaro",
-    href: "/dynasty/ademaro/",
+    href: "/dynasty/ademaro",
     theme: "Parabolica and resilience",
     hero: ademaroImages[0],
     portrait: ademaroImages[1],
@@ -761,15 +761,15 @@ export const drivers: Driver[] = [
       }
     ],
     images: ademaroImages,
-    previous: { label: "Back to Adriano", href: "/dynasty/adriano/" },
-    next: { label: "Continue to Emanuele", href: "/dynasty/emanuele/" }
+    previous: { label: "Back to Adriano", href: "/dynasty/adriano" },
+    next: { label: "Continue to Emanuele", href: "/dynasty/emanuele" }
   },
   {
     slug: "emanuele",
     generation: "Generation III",
     name: "Emanuele Ademaro Massa",
     shortName: "Emanuele",
-    href: "/dynasty/emanuele/",
+    href: "/dynasty/emanuele",
     theme: "A child's dream",
     hero: emanueleImages[0],
     portrait: emanueleImages[0],
@@ -820,15 +820,15 @@ export const drivers: Driver[] = [
       }
     ],
     images: emanueleImages,
-    previous: { label: "Back to Ademaro", href: "/dynasty/ademaro/" },
-    next: { label: "Meet Filippo", href: "/dynasty/filippo/" }
+    previous: { label: "Back to Ademaro", href: "/dynasty/ademaro" },
+    next: { label: "Meet Filippo", href: "/dynasty/filippo" }
   },
   {
     slug: "filippo",
     generation: "Generation IV",
     name: "Filippo Massa",
     shortName: "Filippo",
-    href: "/dynasty/filippo/",
+    href: "/dynasty/filippo",
     theme: "The fourth generation",
     hero: {
       src: "/images/filippo-hero-cockpit-pre-session.png",
@@ -892,8 +892,8 @@ export const drivers: Driver[] = [
       }
     ],
     images: filippoPageImages,
-    previous: { label: "Back to Emanuele", href: "/dynasty/emanuele/" },
-    next: { label: "Contact 4th Gen Racing", href: "/contact/" }
+    previous: { label: "Back to Emanuele", href: "/dynasty/emanuele" },
+    next: { label: "Contact 4th Gen Racing", href: "/contact" }
   }
 ];
 

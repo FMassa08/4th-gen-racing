@@ -1,13 +1,13 @@
-﻿import type { Metadata } from "next";
+﻿import { pageMetadata } from "../seo";
 import Link from "next/link";
 import { drivers } from "../data/content";
 import { CtaLink } from "../components/links";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/", {
   title: "Home",
   description:
     "A cinematic introduction to 4th Gen Racing: four Massa generations, the Number 6, and a living racing dynasty still moving forward."
-};
+});
 
 export default function HomePage() {
   return (
@@ -27,8 +27,8 @@ export default function HomePage() {
             one red line, from the dawn of Italian road racing to the performance culture shaping the next chapter.
           </p>
           <div className="hero-actions">
-            <CtaLink href="/dynasty/">Explore the Dynasty</CtaLink>
-            <CtaLink href="/number-6/" variant="secondary">
+            <CtaLink href="/dynasty">Explore the Dynasty</CtaLink>
+            <CtaLink href="/number-6" variant="secondary">
               Discover the Number 6
             </CtaLink>
           </div>
@@ -111,7 +111,7 @@ export default function HomePage() {
               The Number 6 began as Adriano's tribute to Ademaro, born on August 6th. Today it reads less like a relic and
               more like a signal: the family mark still accelerating across eras.
             </p>
-            <CtaLink href="/number-6/" variant="secondary">
+            <CtaLink href="/number-6" variant="secondary">
               Discover the Number 6
             </CtaLink>
           </div>
@@ -128,7 +128,7 @@ export default function HomePage() {
               support him through every turn of his career.
             </p>
           </div>
-          <CtaLink href="/contact/">Contact 4th Gen Racing</CtaLink>
+          <CtaLink href="/contact">Contact 4th Gen Racing</CtaLink>
         </div>
       </section>
     </main>

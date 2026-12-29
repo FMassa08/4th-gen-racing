@@ -1,11 +1,11 @@
-﻿import type { Metadata } from "next";
+﻿import { pageMetadata } from "../../seo";
 import { ImageGrid } from "../../components/image-grid";
 import { CtaLink } from "../../components/links";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/contact", {
   title: "Contact",
   description: "Contact 4th Gen Racing for media, archive, partnership, and collaboration inquiries."
-};
+});
 
 const contactEmail = "info@4thgenracing.com";
 

@@ -1,12 +1,12 @@
-﻿import type { Metadata } from "next";
+﻿import { pageMetadata } from "../../seo";
 import { archiveGroups } from "../../data/content";
 import { ImageGrid } from "../../components/image-grid";
 import { CtaLink } from "../../components/links";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/archive", {
   title: "Archive",
   description: "Cars, circuits, faces, and atmosphere from four generations of Massa racing history."
-};
+});
 
 export default function ArchivePage() {
   return (
@@ -62,7 +62,7 @@ export default function ArchivePage() {
             <p className="eyebrow">Media</p>
             <h2>For media, brand, and partnership conversations.</h2>
           </div>
-          <CtaLink href="/contact/">Contact 4th Gen Racing</CtaLink>
+          <CtaLink href="/contact">Contact 4th Gen Racing</CtaLink>
         </div>
       </section>
     </main>

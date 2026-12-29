@@ -1,13 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../../seo";
 import Link from "next/link";
 import { drivers } from "../../data/content";
 import { DynastyNav } from "../../components/dynasty-nav";
 import { CtaLink } from "../../components/links";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/dynasty", {
   title: "Dynasty",
   description: "A living gateway to four generations of Massa racing drivers: Adriano, Ademaro, Emanuele, and Filippo."
-};
+});
 
 export default function DynastyPage() {
   return (
@@ -96,8 +96,8 @@ export default function DynastyPage() {
             <h2>Start with the symbol, then follow the images.</h2>
           </div>
           <div className="continue-actions">
-            <CtaLink href="/number-6/">Number 6</CtaLink>
-            <CtaLink href="/archive/" variant="secondary">
+            <CtaLink href="/number-6">Number 6</CtaLink>
+            <CtaLink href="/archive" variant="secondary">
               Archive
             </CtaLink>
           </div>

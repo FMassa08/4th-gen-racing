@@ -1,11 +1,11 @@
-﻿import type { Metadata } from "next";
+﻿import { pageMetadata } from "../../seo";
 import { ImageGrid } from "../../components/image-grid";
 import { CtaLink } from "../../components/links";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/number-6", {
   title: "The Number 6",
   description: "The Number 6 as a family mark, talisman, and living signal of the Massa racing dynasty."
-};
+});
 
 const markInMotionImages = [
   {
@@ -110,7 +110,7 @@ export default function NumberSixPage() {
             <p className="eyebrow">Continue</p>
             <h2>Return to the full dynasty.</h2>
           </div>
-          <CtaLink href="/dynasty/">Explore the Dynasty</CtaLink>
+          <CtaLink href="/dynasty">Explore the Dynasty</CtaLink>
         </div>
       </section>
     </main>

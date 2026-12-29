@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
+import { siteOrigin } from "../seo";
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [{ userAgent: "*", allow: "/" }],
-    sitemap: "https://www.4thgenracing.com/sitemap.xml"
+    sitemap: `${siteOrigin}/sitemap.xml`
   };
 }
